@@ -1,0 +1,61 @@
+{
+  "data": {
+    "raw_rows": 1067371,
+    "clean_rows": 996987,
+    "customer_rows": 770350,
+    "customers": 5839,
+    "invoices": 39246,
+    "products": 4699,
+    "countries": 43,
+    "revenue": 19034374.35,
+    "start": "2009-12-01",
+    "end": "2011-12-09",
+    "cancel_invoice_rate": 0.17442887795027137,
+    "missing_id_share": 0.22766872999172733,
+    "matched_cancellations": 6227,
+    "uk_share": 0.8541550413502295,
+    "pareto_pct_products": 0.22132368589061502,
+    "best_day": "Thursday",
+    "best_hour": 12,
+    "top20_share": 0.7663779851287643,
+    "repeat_rate": 0.7237540674773077
+  },
+  "clustering": {
+    "k": 4,
+    "sil_kmeans": 0.3651473403783348,
+    "sil_hier": 0.3083953947797499,
+    "sil_baseline": 0.19559259822843192,
+    "ari": 0.5536246163254387,
+    "stability": 0.9973927266541018,
+    "sil_k2": 0.43823691677360216
+  },
+  "rules": {
+    "min_support": 0.01,
+    "min_conf": 0.2,
+    "n": 1142,
+    "hit": 0.10389042692699986,
+    "hit_base": 0.022439166545242605,
+    "test_baskets": 6863
+  },
+  "churn": {
+    "best": "Gradient Boosting",
+    "test_auc": 0.7983637124773405,
+    "pr_auc": 0.8148693665990797,
+    "accuracy": 0.7084603658536586,
+    "precision": 0.6771245059288538,
+    "recall": 0.9247638326585695,
+    "f1": 0.7818026240730177,
+    "auc_selected": 0.7993226806913554,
+    "selected": [
+      "Recency",
+      "AvgGapDays",
+      "Frequency",
+      "Monetary"
+    ],
+    "train_rate": 0.6800405268490375,
+    "test_rate": 0.5647865853658537,
+    "n_train": 4935,
+    "n_test": 5248,
+    "top_feature": "Recency"
+  }
+}

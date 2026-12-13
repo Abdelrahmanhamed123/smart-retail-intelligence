@@ -1,0 +1,8 @@
+step,rows
+Raw rows,1067371
+After removing exact duplicates,1033036
+After separating cancellations,1013932
+After removing quantity or price <= 0,1007913
+After removing non-product codes,1003214
+After removing sales later cancelled,996987
+Rows with Customer ID (RFM and churn),770350

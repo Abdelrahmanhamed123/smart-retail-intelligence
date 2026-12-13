@@ -1,0 +1,5 @@
+features,silhouette_k4
+RFM,0.3651473403783348
+RFM capped at 99%,0.3687830593195003
+8 engineered features,0.26818984084841785
+PCA (4 components),0.30504083257102843

@@ -1,0 +1,5 @@
+method,min_support,hit_rate_at_5,coverage,rules
+Rules (support 0.01) + popular fallback,0.01,0.10389042692699986,0.8570595949293311,1160
+Rules (support 0.015) + popular fallback,0.015,0.06396619554130846,0.6723007431152557,319
+Rules (support 0.02) + popular fallback,0.02,0.04371266210112196,0.5258633250764971,127
+Baseline: most popular,,0.022439166545242605,1.0,0
