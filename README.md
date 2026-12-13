@@ -1,7 +1,7 @@
 # Smart Retail & Customer Intelligence System
 AIE323 Data Mining, Project 1 (UCI Online Retail II).
 
-**Live app:**[ _add your Streamlit URL here_](https://smart-retail-intelligence-jhappreeyn95oxuloqnngq7.streamlit.app/)
+**Live app:**[ _https://smart-retail-intelligence-jhappreeyn95oxuloqnngq7.streamlit.app/_]
 
 ## Features
 Sales analytics · RFM segmentation (K-Means vs Hierarchical) · Apriori vs FP-Growth · recommender · churn risk · What-If simulator · assistant (English/Arabic)
